@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<!-- Main bilingual landing page for RIO / Sidra -->
+<html lang="ar" dir="rtl">
+<head>
+  <!-- Basic document metadata -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>منتجات RIO | شركة سيدرا للصناعات الغذائية</title>
+  <!-- Google font for Arabic/English friendly typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Bootstrap CSS framework -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Custom project styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body data-bs-spy="scroll" data-bs-target="#mainNavbar" data-bs-offset="90" tabindex="0">
+  <!-- Top navigation with section links + language toggle -->
+  <nav id="mainNavbar" class="navbar navbar-expand-lg navbar-dark fixed-top">
+    <div class="container">
+      <a class="navbar-brand fw-bold" href="#home">RIO</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#who-we-are" data-i18n="navWho">من نحن</a></li>
+          <li class="nav-item"><a class="nav-link" href="#our-products" data-i18n="navProducts">منتجاتنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#why-us" data-i18n="navWhy">لماذا تختارنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#distribution" data-i18n="navDistribution">التوزيع</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact" data-i18n="navContact">تواصل معنا</a></li>
+          <li class="nav-item"><a class="nav-link" href="#location" data-i18n="navLocation">الموقع</a></li>
+          <li class="nav-item ms-lg-3 mt-2 mt-lg-0">
+            <button id="langToggle" class="btn btn-sm btn-light lang-toggle" type="button">English</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero section: main slogan, summary, and call-to-action buttons -->
+  <header id="home" class="hero-section d-flex align-items-center">
+    <div class="container">
+      <div class="row align-items-center g-4">
+        <div class="col-lg-7">
+          <span class="badge rounded-pill text-bg-light mb-3 px-3 py-2" data-i18n="heroBadge">منتجات RIO من شركة سيدرا للصناعات الغذائية</span>
+          <h1 class="display-5 fw-bold mb-3" data-i18n="heroTitle">الجودة التي تثق بها… والطعم الذي يرافقك في كل يوم</h1>
+          <p class="lead mb-4" data-i18n="heroText">نقدّم منتجات غذائية ومخبوزات بمعايير تصنيع حديثة، تجمع بين الجودة العالية والطعم المميز لتكون الخيار اليومي للعائلة الليبية.</p>
+          <a href="#contact" class="btn btn-primary btn-lg me-2" data-i18n="heroBtnContact">تواصل معنا</a>
+          <a href="#our-products" class="btn btn-outline-light btn-lg" data-i18n="heroBtnProducts">اكتشف منتجاتنا</a>
+        </div>
+        <div class="col-lg-5">
+          <div class="hero-card p-4">
+            <h5 class="fw-semibold mb-3" data-i18n="heroQuick">لمحة سريعة</h5>
+            <ul class="list-unstyled mb-0">
+              <li class="mb-2" data-i18n="heroPoint1">- جودة تصنيع عالية وثابتة</li>
+              <li class="mb-2" data-i18n="heroPoint2">- منتجات تلائم مختلف الأذواق</li>
+              <li class="mb-2" data-i18n="heroPoint3">- شبكة توزيع داخل السوق الليبي</li>
+              <li data-i18n="heroPoint4">- شراكات فعالة مع الموزعين</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Who we are section: company introduction and vision -->
+  <section id="who-we-are" class="section-padding">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="section-title" data-i18n="whoTitle">من نحن</h2>
+          <p data-i18n="whoText1">شركة سيدرا للصناعات الغذائية هي شركة ليبية متخصصة في إنتاج المخبوزات والمنتجات الغذائية وفق أعلى معايير الجودة.</p>
+          <p class="mb-0" data-i18n="whoText2">نلتزم بتقديم منتجات تجمع بين الطعم المميز وتقنيات التصنيع الحديثة، بما يلبي احتياجات السوق ويعزز ثقة المستهلك، لنكون خياراً أساسياً لدى العائلة الليبية.</p>
+        </div>
+        <div class="col-lg-6">
+          <div class="info-box">
+            <h5 class="fw-semibold mb-3" data-i18n="visionTitle">رؤيتنا</h5>
+            <p class="mb-0" data-i18n="visionText">أن نكون علامة موثوقة في الصناعات الغذائية داخل ليبيا عبر تقديم جودة مستمرة ومنتجات تواكب احتياجات المستهلك اليومية.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products section: high-level categories/cards -->
+  <section id="our-products" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center" data-i18n="productsTitle">منتجاتنا</h2>
+      <p class="section-subtitle text-center" data-i18n="productsText">نقدم مجموعة متنوعة من المخبوزات والمنتجات المغلفة بعناية، لتناسب مختلف الأذواق وأنماط الاستهلاك اليومية، مع الحفاظ على جودة ثابتة في كل منتج.</p>
+      <div class="row g-4">
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title" data-i18n="product1Title">المخبوزات</h5>
+              <p class="card-text" data-i18n="product1Text">تشكيلة متنوعة بطعم غني وجودة تصنيع موثوقة.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title" data-i18n="product2Title">منتجات مغلفة</h5>
+              <p class="card-text" data-i18n="product2Text">تغليف عملي يحافظ على الجودة والطزاجة طوال اليوم.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title" data-i18n="product3Title">منتجات يومية</h5>
+              <p class="card-text" data-i18n="product3Text">حلول غذائية مناسبة للاستهلاك اليومي للعائلة الليبية.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="card product-card h-100 border-0 shadow-sm">
+            <div class="card-body">
+              <h5 class="card-title" data-i18n="product4Title">منتجات RIO</h5>
+              <p class="card-text" data-i18n="product4Text">جودة تثق بها وطعم يرافقك في كل يوم.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why choose us section: key value propositions -->
+  <section id="why-us" class="section-padding">
+    <div class="container">
+      <h2 class="section-title text-center" data-i18n="whyTitle">لماذا تختارنا</h2>
+      <div class="row g-4 mt-1">
+        <div class="col-md-4">
+          <div class="feature-box h-100">
+            <h5 class="fw-semibold" data-i18n="whyCard1Title">جودة في كل مرحلة</h5>
+            <p class="mb-0" data-i18n="whyCard1Text">نهتم بكافة مراحل الإنتاج بدءاً من اختيار المكونات وحتى التغليف النهائي.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-box h-100">
+            <h5 class="fw-semibold" data-i18n="whyCard2Title">طعم مميز</h5>
+            <p class="mb-0" data-i18n="whyCard2Text">نقدّم منتجات تجمع بين المذاق الرائع والمعايير الحديثة للتصنيع.</p>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="feature-box h-100">
+            <h5 class="fw-semibold" data-i18n="whyCard3Title">ثقة واستمرارية</h5>
+            <p class="mb-0" data-i18n="whyCard3Text">منتج يعكس الجودة والثقة والاستمرارية ويعزز حضورنا في السوق.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Distribution section: network details and key metrics -->
+  <section id="distribution" class="section-padding bg-light">
+    <div class="container">
+      <div class="row g-4 align-items-center">
+        <div class="col-lg-6">
+          <h2 class="section-title" data-i18n="distributionTitle">التوزيع</h2>
+          <p data-i18n="distributionText">نعمل على توسيع شبكة التوزيع داخل السوق الليبي، ونسعى إلى بناء شراكات فعالة مع الموزعين، بما يحقق انتشاراً أوسع لمنتجات RIO.</p>
+          <ul class="distribution-list mb-0">
+            <li data-i18n="distributionPoint1">تغطية مستمرة لمختلف المناطق داخل ليبيا</li>
+            <li data-i18n="distributionPoint2">شراكات فعالة مع موزعين معتمدين</li>
+            <li data-i18n="distributionPoint3">انتشار أوسع لمنتجات RIO في السوق</li>
+            <li data-i18n="distributionPoint4">التزام بجودة المنتج أثناء النقل والتسليم</li>
+          </ul>
+        </div>
+        <div class="col-lg-6">
+          <div class="distribution-card p-4">
+            <h5 class="fw-semibold mb-3" data-i18n="networkTitle">مؤشرات الشبكة</h5>
+            <div class="row g-3">
+              <div class="col-6">
+                <div class="stat-card">
+                  <h3 class="mb-1">250+</h3>
+                  <p class="mb-0" data-i18n="stat1">نقطة بيع</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <h3 class="mb-1">12+</h3>
+                  <p class="mb-0" data-i18n="stat2">مدينة مستهدفة</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <h3 class="mb-1">98%</h3>
+                  <p class="mb-0" data-i18n="stat3">انتظام في التوريد</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat-card">
+                  <h3 class="mb-1">24/7</h3>
+                  <p class="mb-0" data-i18n="stat4">جاهزية للتواصل</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section: contact information and message form -->
+  <section id="contact" class="section-padding">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-5">
+          <h2 class="section-title" data-i18n="contactTitle">تواصل معنا</h2>
+          <p data-i18n="contactText">نسعد بتواصلكم معنا للاستفسارات وبناء الشراكات وتوفير منتجات RIO ضمن شبكة التوزيع.</p>
+          <ul class="list-unstyled contact-list">
+            <li><strong>📍</strong> <span data-i18n="contactAddress">طرابلس – عين زارة الجنوبي</span></li>
+            <li><strong>📞</strong> <span data-i18n="contactPhone">0912257400 / 0912257300</span></li>
+            <li><strong>✉️</strong> info@sidraco.ly</li>
+          </ul>
+        </div>
+        <div class="col-lg-7">
+          <form id="contactForm" class="contact-form p-4">
+            <div class="row g-3">
+              <div class="col-md-6">
+                <label for="name" class="form-label" data-i18n="labelName">الاسم الكامل</label>
+                <input type="text" class="form-control" id="name" placeholder="اكتب اسمك" data-i18n-placeholder="placeholderName" required>
+              </div>
+              <div class="col-md-6">
+                <label for="email" class="form-label" data-i18n="labelEmail">البريد الإلكتروني</label>
+                <input type="email" class="form-control" id="email" placeholder="you@example.com" required>
+              </div>
+              <div class="col-12">
+                <label for="subject" class="form-label" data-i18n="labelSubject">الموضوع</label>
+                <input type="text" class="form-control" id="subject" placeholder="موضوع الرسالة" data-i18n-placeholder="placeholderSubject" required>
+              </div>
+              <div class="col-12">
+                <label for="message" class="form-label" data-i18n="labelMessage">الرسالة</label>
+                <textarea class="form-control" id="message" rows="5" placeholder="اكتب رسالتك هنا..." data-i18n-placeholder="placeholderMessage" required></textarea>
+              </div>
+              <div class="col-12 d-flex align-items-center gap-3">
+                <button type="submit" class="btn btn-primary px-4" data-i18n="sendMessage">إرسال الرسالة</button>
+                <span id="formStatus" class="form-status" aria-live="polite"></span>
+              </div>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Location section: embedded map for office location -->
+  <section id="location" class="section-padding bg-light">
+    <div class="container">
+      <h2 class="section-title text-center" data-i18n="locationTitle">الموقع</h2>
+      <p class="section-subtitle text-center" data-i18n="locationText">مقر شركة سيدرا للصناعات الغذائية - طرابلس، عين زارة الجنوبي.</p>
+      <div class="map-wrapper">
+        <iframe
+          title="موقع شركة سيدرا للصناعات الغذائية"
+          src="https://www.google.com/maps?q=Tripoli+عين+زارة+الجنوبي&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer: rights + company tagline -->
+  <footer class="site-footer py-4">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-2">
+      <p class="mb-0" data-i18n="footerRights">&copy; <span id="currentYear"></span> منتجات RIO - شركة سيدرا للصناعات الغذائية. جميع الحقوق محفوظة.</p>
+      <p class="mb-0" data-i18n="footerTagline">الجودة التي تثق بها… والطعم الذي يرافقك في كل يوم</p>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS bundle (includes Popper) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- Custom scripts: translations, form behavior, and interactions -->
+  <script src="script.js"></script>
+</body>
+</html>

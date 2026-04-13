@@ -1,0 +1,216 @@
+/* ========================================
+   Theme variables (brand colors + Bootstrap override)
+   ======================================== */
+:root {
+  --primary: #e10613;
+  --primary-dark: #b40010;
+  --dark: #5f0007;
+  --text: #3c0f12;
+  --light-bg: #fff5f6;
+  --soft-red: #ffe6e8;
+  --bs-primary: #e10613;
+  --bs-primary-rgb: 225, 6, 19;
+}
+
+/* Reset for consistent box model across elements */
+* {
+  box-sizing: border-box;
+}
+
+/* Base page styles: typography, text flow, and background */
+body {
+  font-family: "Cairo", sans-serif;
+  color: var(--text);
+  line-height: 1.6;
+  text-align: start;
+  background-color: #fffdfd;
+}
+
+/* Top navbar styling with brand gradient and blur */
+.navbar {
+  background: linear-gradient(90deg, rgba(128, 0, 10, 0.95), rgba(225, 6, 19, 0.94));
+  backdrop-filter: blur(6px);
+  transition: all 0.3s ease;
+}
+
+/* Brand wordmark spacing */
+.navbar-brand {
+  letter-spacing: 1px;
+}
+
+/* Navigation link weight for better readability */
+.nav-link {
+  font-weight: 500;
+}
+
+/* Language toggle button in navbar */
+.lang-toggle {
+  font-weight: 700;
+  min-width: 90px;
+}
+
+/* Hero section visual treatment and spacing */
+.hero-section {
+  min-height: 95vh;
+  padding: 8rem 0 4rem;
+  color: #fff;
+  background:
+    linear-gradient(120deg, rgba(90, 0, 8, 0.92), rgba(225, 6, 19, 0.9)),
+    url("https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1400&q=80") center / cover;
+}
+
+/* Frosted card used inside hero */
+.hero-card {
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.28);
+}
+
+/* Shared vertical spacing for all content sections */
+.section-padding {
+  padding: 5rem 0;
+}
+
+/* Section heading style */
+.section-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: var(--dark);
+  margin-bottom: 1rem;
+}
+
+/* Section subtitle width and spacing */
+.section-subtitle {
+  max-width: 700px;
+  margin: 0 auto 2rem;
+}
+
+/* Shared card containers across sections */
+.info-box,
+.feature-box,
+.distribution-card,
+.contact-form {
+  background: #fff;
+  border: 1px solid #ffd1d6;
+  border-radius: 14px;
+  box-shadow: 0 10px 25px rgba(140, 0, 14, 0.08);
+}
+
+/* Content padding for info and feature cards */
+.info-box,
+.feature-box {
+  padding: 2rem;
+}
+
+/* Product card styling + hover transition */
+.product-card {
+  border-radius: 12px;
+  border: 1px solid #ffd9dd !important;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 14px 30px rgba(165, 0, 18, 0.2) !important;
+}
+
+/* Distribution bullet list indentation in RTL/LTR */
+.distribution-list {
+  padding-inline-start: 1.2rem;
+}
+
+.distribution-list li {
+  margin-bottom: 0.7rem;
+}
+
+/* Metric/stat cards in distribution section */
+.stat-card {
+  background: var(--light-bg);
+  border: 1px solid #ffc8cf;
+  border-radius: 12px;
+  text-align: center;
+  padding: 1rem;
+}
+
+.stat-card h3 {
+  color: #c30010;
+  font-weight: 800;
+}
+
+/* Contact list spacing */
+.contact-list li {
+  margin-bottom: 0.6rem;
+}
+
+/* Form control look and spacing */
+.form-control {
+  border-radius: 10px;
+  border: 1px solid #f2b0b8;
+  padding: 0.75rem 0.85rem;
+}
+
+/* Form focus ring matches brand color */
+.form-control:focus {
+  border-color: var(--primary);
+  box-shadow: 0 0 0 0.2rem rgba(225, 6, 19, 0.2);
+}
+
+/* Inline status text for form feedback */
+.form-status {
+  font-weight: 600;
+  font-size: 0.95rem;
+}
+
+/* Map container styling */
+.map-wrapper {
+  overflow: hidden;
+  border-radius: 14px;
+  border: 1px solid #ffc3cb;
+  box-shadow: 0 12px 30px rgba(126, 0, 12, 0.12);
+}
+
+.map-wrapper iframe {
+  width: 100%;
+  height: 360px;
+  border: 0;
+}
+
+/* Footer gradient and text color */
+.site-footer {
+  background: linear-gradient(90deg, #78000b, #c30010);
+  color: #ffeef0;
+}
+
+/* Primary button overrides for brand */
+.btn-primary {
+  background-color: var(--primary);
+  border-color: var(--primary);
+}
+
+.btn-primary:hover,
+.btn-primary:focus {
+  background-color: var(--primary-dark);
+  border-color: var(--primary-dark);
+}
+
+/* Outline light button hover text tweak */
+.btn-outline-light:hover {
+  color: #a1000d;
+}
+
+/* Light section background override */
+.bg-light {
+  background-color: #fff4f5 !important;
+}
+
+/* Responsive adjustments for tablet/mobile */
+@media (max-width: 991.98px) {
+  .hero-section {
+    min-height: auto;
+    padding-top: 7rem;
+  }
+
+  .section-title {
+    font-size: 1.7rem;
+  }
+}
